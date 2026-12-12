@@ -1,8 +1,7 @@
 ---
 layout: post
-date: 2015-10-22 15:59:00-0400
+date: 2026-06-15 15:59:00-0400
 inline: true
 related_posts: false
 ---
-
-A simple inline announcement.
+First day at Citi as Technology Summer Analyst in Warsaw

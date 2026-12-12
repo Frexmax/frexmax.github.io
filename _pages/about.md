@@ -24,9 +24,9 @@ latest_posts:
 ---
 Thanks for stumbling upon this website in the vast ocean of the internet! I'm Bartek (Bartłomiej) Nowak, currently an honours student in computer science at TU Delft in the Netherlands.
 
-I love the whole of CS, from low-level assembly programming to frontier LLMs. The computer is simply a fascinating invention whose full powers we still haven't discovered, but when we do, I want to be one of the first to know!
+I love the whole of CS, from low-level assembly programming to frontier LLMs. The computer is simply a fascinating invention whose full powers we still haven't discovered, but when we do, I want to be one of the first to know.
 
-To that end, my current research focuses on making LLM reasoning interpretable: with Glassbox, we turn a model's reasoning into argument maps that people can inspect and challenge. The current prototype can be found at [project-glassbox.com](project-glassbox.com). This is ongoing work with a lot of potential research, so it will be getting updated and improved!
+To that end, my current research focuses on making LLM reasoning interpretable: with Glassbox, we turn a model's reasoning into argument maps that people can inspect and challenge. The current prototype can be found at [project-glassbox.com](project-glassbox.com). This is ongoing work with a lot of potential research, so it will be getting updated and improved.
 
 On this website you will find detailed information about me and my work, but also random thoughts on a vast number of topics, such as logic, literature, history, sports, and more. I sincerely hope they will spark your curiosity!
 
