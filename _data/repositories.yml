@@ -4,7 +4,6 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
-  - Frexmax/frexmax.github.io
   - Frexmax/Tetris-x86-64-Assembly
   - Frexmax/RobotControlAI
   - AttackingOrDefending/RL-Gammon
