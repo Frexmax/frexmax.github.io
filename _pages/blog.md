@@ -3,6 +3,7 @@ layout: default
 permalink: /blog/
 title: blog
 nav: false # hidden until the first post is written; set back to true to show the tab
+sitemap: false # keep the empty blog out of search engines; remove this line with the first post
 nav_order: 1
 pagination:
   enabled: true
