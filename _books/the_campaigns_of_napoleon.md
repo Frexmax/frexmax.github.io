@@ -12,4 +12,3 @@ released: 1966
 stars: 5
 status: Finished
 ---
-

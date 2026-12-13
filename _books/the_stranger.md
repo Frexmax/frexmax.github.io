@@ -12,4 +12,3 @@ released: 1942
 stars: 4.5
 status: Finished
 ---
-

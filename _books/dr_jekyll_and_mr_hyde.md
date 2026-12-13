@@ -12,4 +12,3 @@ released: 1886
 stars: 4
 status: Finished
 ---
-

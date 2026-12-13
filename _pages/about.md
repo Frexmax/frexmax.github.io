@@ -22,6 +22,7 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
+
 Thanks for stumbling upon this website in the vast ocean of the internet! I'm Bartek (Bartłomiej) Nowak, currently an honours student in computer science at TU Delft in the Netherlands.
 
 I love the whole of CS, from low-level assembly programming to frontier LLMs. The computer is simply a fascinating invention whose full powers we still haven't discovered, but when we do, I want to be one of the first to know.

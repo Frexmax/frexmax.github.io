@@ -12,4 +12,3 @@ released: 1987
 stars: 5
 status: Finished
 ---
-

@@ -13,4 +13,3 @@ released: 1862
 stars: 5
 status: Finished
 ---
-

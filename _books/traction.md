@@ -10,6 +10,6 @@ date: 2026-12-06
 started: 2026-12-06
 finished:
 released: 2014
-stars: 
+stars:
 status: Reading
 ---
