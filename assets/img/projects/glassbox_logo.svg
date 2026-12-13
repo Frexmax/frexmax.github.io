@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="Glassbox symbol">
+  <title>Glassbox symbol</title>
+  <desc>Glassbox icon mark — an isometric glass cube with three internal connections meeting at face centers, converging on a highlighted core.</desc>
+
+  <!-- Glass faces -->
+  <polygon points="28,50 80,20 132,50 80,80" fill="#3B82F6" fill-opacity="0.10"/>
+  <polygon points="28,50 80,80 80,140 28,110" fill="#3B82F6" fill-opacity="0.10"/>
+  <polygon points="132,50 132,110 80,140 80,80" fill="#3B82F6" fill-opacity="0.10"/>
+
+  <!-- Cube wireframe -->
+  <g stroke="#2563EB" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 80,20 L 132,50 L 132,110 L 80,140 L 28,110 L 28,50 Z"/>
+    <path d="M 28,50 L 80,80 L 132,50"/>
+    <line x1="80" y1="80" x2="80" y2="140"/>
+  </g>
+
+  <!-- Three internal lines to face centers -->
+  <g stroke="#2563EB" stroke-width="1.1" stroke-linecap="round" opacity="0.5">
+    <line x1="80" y1="80" x2="80" y2="50"/>
+    <line x1="80" y1="80" x2="54" y2="95"/>
+    <line x1="80" y1="80" x2="106" y2="95"/>
+  </g>
+
+  <!-- Face-center nodes -->
+  <circle cx="80" cy="50" r="3.5" fill="#2563EB"/>
+  <circle cx="54" cy="95" r="3.5" fill="#2563EB"/>
+  <circle cx="106" cy="95" r="3.5" fill="#2563EB"/>
+
+  <!-- Highlighted core -->
+  <circle cx="80" cy="80" r="13" fill="#F59E0B" opacity="0.16"/>
+  <circle cx="80" cy="80" r="7" fill="#F59E0B"/>
+</svg>
