@@ -3,6 +3,7 @@ layout: page
 title: Tetris in x86-64 Assembly
 description: A complete Tetris game written in 6,699 lines of x86-64 assembly
 img: assets/img/projects/tetris.png
+og_image: /assets/img/og/tetris_assembly.jpg # link-preview card (1200x630)
 importance: 1
 category: software
 github: https://github.com/Frexmax/Tetris-x86-64-Assembly

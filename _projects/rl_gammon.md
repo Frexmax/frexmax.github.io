@@ -3,6 +3,7 @@ layout: page
 title: RL-Gammon
 description: A reinforcement learning backgammon agent, built to compete in the ICGA Computer Olympiad
 img: assets/img/projects/rl_gammon_board.png
+og_image: /assets/img/og/rl_gammon.jpg # link-preview card (1200x630)
 importance: 2
 category: AI
 github: https://github.com/AttackingOrDefending/RL-Gammon

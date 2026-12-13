@@ -3,6 +3,7 @@ layout: page
 title: BoardGameAI
 description: AlphaZero-style self-play agents for Tic-Tac-Toe, Connect 4 and Checkers
 img: assets/img/projects/checkers.png
+og_image: /assets/img/og/board_game_ai.jpg # link-preview card (1200x630)
 importance: 1
 category: AI
 github: https://github.com/Frexmax/BoardGameAI
@@ -12,7 +13,7 @@ github: https://github.com/Frexmax/BoardGameAI
 
 BoardGameAI trains reinforcement learning agents to play three board games of increasing difficulty: **Tic-Tac-Toe**, **Connect 4** and
 **Checkers**. Each agent learns purely through self-play, using an Actor-Critic neural network guided by Monte Carlo Tree Search (MCTS), the
-same general approach popularised by AlphaZero. No human game data is used: the agent starts from random play and improves by playing against
+same general approach popularized by AlphaZero. No human game data is used: the agent starts from random play and improves by playing against
 itself.
 
 <div class="row justify-content-sm-center">

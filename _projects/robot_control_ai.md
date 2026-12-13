@@ -3,6 +3,7 @@ layout: page
 title: RobotControlAI
 description: Deep reinforcement learning for a simulated robot arm that reaches, pushes and lifts objects
 img: assets/img/projects/robot_control_ai.jpg
+og_image: /assets/img/og/robot_control_ai.jpg # link-preview card (1200x630)
 importance: 3
 category: AI
 github: https://github.com/Frexmax/RobotControlAI

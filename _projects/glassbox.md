@@ -3,6 +3,7 @@ layout: page
 title: Glassbox
 description: Argument maps that make LLM reasoning interpretable, inspectable and contestable
 img: assets/img/projects/glassbox_logo.svg
+og_image: /assets/img/og/glassbox.jpg # link-preview card (1200x630)
 importance: 0
 category: AI
 ---

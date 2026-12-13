@@ -39,7 +39,8 @@ Every push to `main` builds the site and deploys it to GitHub Pages through
 The site is built on [al-folio](https://github.com/alshedivat/al-folio), a Jekyll theme for academic websites, released under the MIT License
 (see [`LICENSE`](LICENSE)). The theme's layouts and styles come from its gems. A few of them are overridden locally:
 
+- [`_layouts/about.liquid`](_layouts/about.liquid): the portrait's alt text comes from `profile.alt` in `_pages/about.md`
 - [`_includes/footer.liquid`](_includes/footer.liquid): no copyright line
 - [`_includes/cv/experience.liquid`](_includes/cv/experience.liquid): a date range within one year shows that year once
 - [`_includes/repository/repo_user.liquid`](_includes/repository/repo_user.liquid): the GitHub stats card hides the rank
-- [`assets/css/main.scss`](assets/css/main.scss): no list bullets or borders next to the CV date badges
+- [`assets/css/main.scss`](assets/css/main.scss): teal light-mode accent (the favicon colour); no list bullets or borders next to the CV date badges
