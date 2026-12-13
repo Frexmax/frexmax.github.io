@@ -8,6 +8,8 @@ category: AI
 github: https://github.com/Frexmax/BoardGameAI
 ---
 
+**Year:** 2023
+
 BoardGameAI trains reinforcement learning agents to play three board games of increasing difficulty: **Tic-Tac-Toe**, **Connect 4** and
 **Checkers**. Each agent learns purely through self-play, using an Actor-Critic neural network guided by Monte Carlo Tree Search (MCTS), the
 same general approach popularised by AlphaZero. No human game data is used: the agent starts from random play and improves by playing against

@@ -5,7 +5,7 @@ cv:
   summary: >-
     Computer Science student at Delft University of Technology working on interpretable large language models, and a member of the European
     Association for Artificial Intelligence (EurAI). First author (equal contribution) of two papers on Glassbox, a system that turns LLM reasoning
-    into inspectable argument maps, built with researchers from Google DeepMind and Google (Zurich) and TU Delft. Experience spans AI research,
+    into inspectable argument maps, built with researchers from Google DeepMind, Google Zurich and TU Delft. Experience spans AI research,
     enterprise software engineering at Citi, systems programming, and founding the startup AvenX.
 
   social_networks:
@@ -89,6 +89,18 @@ cv:
         summary: B. Nowak\*, V. K. Bičkov\*, E. Georgievskii\*, I. Pantidis\*, F. Prystauka\* (\*equal contribution)
 
     Projects:
+      - name: Deep reinforcement learning for robot control
+        date: 2026-07
+        highlights:
+          - Trained a simulated Franka Panda arm in PyBullet to reach, push and lift a cube with DDPG, using Hindsight Experience Replay for sparse
+            rewards and parallel data collection.
+
+      - name: Reinforcement learning agent for backgammon
+        date: 2026-06
+        highlights:
+          - Co-developed a backgammon agent combining TD learning, MuZero-style self-play and star-minimax search over chance nodes, built to compete
+            in the ICGA Computer Olympiad.
+
       - name: Tetris in x86-64 assembly
         date: 2024-10
         highlights:
@@ -134,8 +146,7 @@ cv:
       - name: Data & ML libraries
         keywords: [NumPy, Pandas, SciPy, Matplotlib, TensorFlow, PyTorch, XGBoost]
       - name: Tools & other
-        keywords:
-          [Git, GitHub Actions, Docker, React, LaTeX, OpenShift, Tekton, Harness, Jira, Confluence, "AI coding tools (Claude Code, Devin)"]
+        keywords: [Git, GitHub Actions, Docker, React, LaTeX, OpenShift, Tekton, Harness, Jira, Confluence, "AI coding tools (Claude Code, Devin)"]
 
     Languages:
       - name: Polish

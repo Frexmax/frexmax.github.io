@@ -8,6 +8,8 @@ category: software
 github: https://github.com/Frexmax/Tetris-x86-64-Assembly
 ---
 
+**Year:** 2024
+
 A full Tetris game written in **x86-64 assembly**, built for the Computer Organisation course (CSE1400) at TU Delft together with
 [batm0use](https://github.com/batm0use). The game logic spans 6,699 lines of assembly, relying on careful use of CPU instructions, registers
 and the stack; the [raylib](https://www.raylib.com/) library is called for the window, graphics, music and keyboard input.

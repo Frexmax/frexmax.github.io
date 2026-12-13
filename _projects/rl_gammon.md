@@ -8,6 +8,8 @@ category: AI
 github: https://github.com/AttackingOrDefending/RL-Gammon
 ---
 
+**Year:** 2026
+
 RL-Gammon is a reinforcement learning agent for **backgammon**, developed together with
 [AttackingOrDefending](https://github.com/AttackingOrDefending).
 

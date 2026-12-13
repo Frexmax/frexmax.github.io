@@ -7,6 +7,8 @@ importance: 0
 category: AI
 ---
 
+**Year:** 2026
+
 **Glassbox** is a chat system that pairs every answer from a large language model (LLM) with an **argument map**: a typed graph of the
 claims behind the answer and how they support or attack each other. It makes the model's stated reasoning _interpretable_, _inspectable_ and
 _interactive_.
@@ -49,13 +51,13 @@ again. A slider sets the judge level:
 
 <div class="table-responsive" markdown="1">
 
-| Level   | Judges (_N_) | Max. repairs (_k_) |
-| ------- | :----------: | :----------------: |
-| none    |      0       |         0          |
-| low     |      1       |         1          |
-| medium  |      3       |         2          |
-| high    |      5       |         2          |
-| max     |      7       |         3          |
+| Level  | Judges (_N_) | Max. repairs (_k_) |
+| ------ | :----------: | :----------------: |
+| none   |      0       |         0          |
+| low    |      1       |         1          |
+| medium |      3       |         2          |
+| high   |      5       |         2          |
+| max    |      7       |         3          |
 
 </div>
 
@@ -108,14 +110,14 @@ compared each framework and auto mode against chain-of-thought (CoT) for two mod
 
 <div class="table-responsive" markdown="1">
 
-| Model               | Benchmark         |   CoT    |  Prop.   | Toulmin  |   QBAF   |  Bayes.  |   Auto   |
-| ------------------- | ----------------- | :------: | :------: | :------: | :------: | :------: | :------: |
-| DeepSeek V4.1 Flash | HellaSwag (1000)  |   90.0   |   88.0   |   90.9   | **91.4** |   86.5   |   89.8   |
-|                     | HLE-MC (563)      |   20.2   |   18.3   | **20.6** |   19.7   |   16.2   |   18.3   |
-|                     | StrategyQA (682)  |   84.6   |   84.0   |   79.9   |   79.5   | **85.5** |   83.6   |
-| Claude Haiku 5.5    | HellaSwag (1000)  |   85.8   |   86.2   |   86.0   |   86.2   |   85.8   | **86.5** |
-|                     | HLE-MC (563)      |   25.6   |   26.5   |   25.6   |   26.6   | **28.6** |   26.3   |
-|                     | StrategyQA (682)  | **84.6** |   84.3   |   83.7   |   82.8   |   84.3   |   83.6   |
+| Model               | Benchmark        |   CoT    | Prop. | Toulmin  |   QBAF   |  Bayes.  |   Auto   |
+| ------------------- | ---------------- | :------: | :---: | :------: | :------: | :------: | :------: |
+| DeepSeek V4.1 Flash | HellaSwag (1000) |   90.0   | 88.0  |   90.9   | **91.4** |   86.5   |   89.8   |
+|                     | HLE-MC (563)     |   20.2   | 18.3  | **20.6** |   19.7   |   16.2   |   18.3   |
+|                     | StrategyQA (682) |   84.6   | 84.0  |   79.9   |   79.5   | **85.5** |   83.6   |
+| Claude Haiku 5.5    | HellaSwag (1000) |   85.8   | 86.2  |   86.0   |   86.2   |   85.8   | **86.5** |
+|                     | HLE-MC (563)     |   25.6   | 26.5  |   25.6   |   26.6   | **28.6** |   26.3   |
+|                     | StrategyQA (682) | **84.6** | 84.3  |   83.7   |   82.8   |   84.3   |   83.6   |
 
 </div>
 

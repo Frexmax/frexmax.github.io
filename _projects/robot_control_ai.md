@@ -8,6 +8,8 @@ category: AI
 github: https://github.com/Frexmax/RobotControlAI
 ---
 
+**Year:** 2026
+
 RobotControlAI trains a simulated **Franka Panda** robot gripper to **reach**, **push** and **lift** a cube to a goal position, using
 **DDPG** (Deep Deterministic Policy Gradient). The physics simulation runs in [PyBullet](https://pybullet.org/).
 
