@@ -42,3 +42,10 @@
 .cv .list-group-item {
   list-style: none;
 }
+
+// The date column on CV entries is a small table; its cells inherit a 1px
+// top border that shows as a thin line above each date badge.
+.cv table.table-cv td,
+.cv table.table-cv th {
+  border-top: none;
+}

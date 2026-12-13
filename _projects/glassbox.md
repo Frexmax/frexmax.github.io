@@ -59,6 +59,12 @@ again. A slider sets the judge level:
 A judging view shows every run: each judge's vote, the map it judged, and its assessment, so users can see exactly why a map was rejected and
 how it was repaired.
 
+{% include figure.liquid loading="lazy" path="assets/img/projects/glassbox_judging.png" title="The judging view" class="img-fluid rounded z-depth-1" %}
+
+<div class="caption">
+    The judging view for the example below: the first draft was rejected by two of three judges, and the repaired map (run 2) passed.
+</div>
+
 ## Interactive: contesting the reasoning
 
 For QBAF and Bayesian maps, users can push back on the reasoning directly in the map: adjust a confidence or prior, add their own argument,
@@ -75,11 +81,22 @@ map. Its new map then goes through the judges again.
 
 ## Example
 
-A researcher asks whether to accept a fourth review request this month. Auto mode chooses a QBAF, since the decision weighs workload and
-career benefits against available time. Two of three judges reject the first draft because its supporting arguments are disconnected from
-the claim; the repaired map rates accepting at 40%. The researcher then raises the confidence of "you have capacity in your schedule" from
-0.60 to 0.90 and submits the edit. The model adopts it, drops an attack the edit resolves, and the claim rises to 63%: the researcher has seen
-why the model leaned towards declining, watched a flawed map get repaired, and changed the outcome by correcting one assumption.
+**1. Ask.** A researcher asks whether to accept a fourth review request this month. Auto mode chooses a QBAF, since the decision weighs
+workload and career benefits against available time. Two of three judges reject the first draft because its supporting arguments are
+disconnected from the claim (see the judging view above); the repaired map rates accepting at 40%.
+
+{% include figure.liquid loading="lazy" path="assets/img/projects/glassbox_step1_reply.png" title="The first reply and its argument map" class="img-fluid rounded z-depth-1" %}
+
+**2. Contest.** Without rephrasing the question, the researcher raises the confidence of "you have capacity in your schedule" from 0.60 to
+0.90, watches the claim rise to 52%, and submits the edit with a short note explaining why.
+
+{% include figure.liquid loading="lazy" path="assets/img/projects/glassbox_step3_submit.png" title="Submitting an edit with a note" class="img-fluid rounded z-depth-1" %}
+
+**3. Compare.** The model adopts the edit and drops the "other commitments" attack that the note resolves; two of three judges accept the new
+map, and the claim rises to 63%. Compared with plain chat, the researcher has seen why the model leaned towards declining, watched a flawed
+map get repaired, and changed the outcome by correcting one assumption.
+
+{% include figure.liquid loading="lazy" path="assets/img/projects/glassbox_step4_after.png" title="The model's reply after the edit" class="img-fluid rounded z-depth-1" %}
 
 ## Does it cost accuracy?
 
