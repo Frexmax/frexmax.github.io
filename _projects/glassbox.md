@@ -5,16 +5,15 @@ description: Argument maps that make LLM reasoning interpretable, inspectable an
 img: assets/img/projects/glassbox_logo.svg
 importance: 0
 category: AI
-related_publications: true
 ---
 
 **Glassbox** is a chat system that pairs every answer from a large language model (LLM) with an **argument map**: a typed graph of the
 claims behind the answer and how they support or attack each other. It makes the model's stated reasoning _interpretable_, _inspectable_ and
-_interactive_ {% cite nowak2026glassbox nowak2026argumentmaps %}.
+_interactive_.
 
 [Try Glassbox](https://project-glassbox.com) · [Read the paper on arXiv](https://arxiv.org/abs/2611.38626)
 
-{% include figure.liquid loading="eager" path="assets/img/projects/glassbox_interface.png" title="The Glassbox interface" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="eager" path="assets/img/projects/glassbox_interface.png" alt="Glassbox interface with a chat on the left and a QBAF argument map on the right, one node edited by the user" title="The Glassbox interface" class="img-fluid rounded z-depth-1" %}
 
 <div class="caption">
     The Glassbox interface while a user contests an argument map: the chat on the left, the argument map (here a QBAF) on the right, with
@@ -48,6 +47,8 @@ holds the draft back while the judges vote pass or fail on a rubric of syntax, v
 calibration. A map passes on a strict majority. If it fails, the same model repairs it using the judges' feedback, and the repair is judged
 again. A slider sets the judge level:
 
+<div class="table-responsive" markdown="1">
+
 | Level   | Judges (_N_) | Max. repairs (_k_) |
 | ------- | :----------: | :----------------: |
 | none    |      0       |         0          |
@@ -56,10 +57,12 @@ again. A slider sets the judge level:
 | high    |      5       |         2          |
 | max     |      7       |         3          |
 
+</div>
+
 A judging view shows every run: each judge's vote, the map it judged, and its assessment, so users can see exactly why a map was rejected and
 how it was repaired.
 
-{% include figure.liquid loading="lazy" path="assets/img/projects/glassbox_judging.png" title="The judging view" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="lazy" path="assets/img/projects/glassbox_judging.png" alt="Judging view listing two runs: the first draft rejected by two of three judges, the repaired map accepted" title="The judging view" class="img-fluid rounded z-depth-1" %}
 
 <div class="caption">
     The judging view for the example below: the first draft was rejected by two of three judges, and the repaired map (run 2) passed.
@@ -72,7 +75,7 @@ or remove one. The map recomputes immediately, showing each edited node's old va
 submits the edits, the model receives them together with all recomputed values and must either adopt them or justify keeping its original
 map. Its new map then goes through the judges again.
 
-{% include figure.liquid loading="eager" path="assets/img/projects/glassbox_loops.png" title="The judge loop and the contest loop" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="eager" path="assets/img/projects/glassbox_loops.png" alt="Diagram of the judge loop, which checks and repairs maps during streaming, and the contest loop, which sends user edits back to the model" title="The judge loop and the contest loop" class="img-fluid rounded z-depth-1" %}
 
 <div class="caption">
     The two loops. The judge loop (top) checks and repairs each argument map during streaming; the contest loop (bottom) feeds user edits
@@ -85,23 +88,25 @@ map. Its new map then goes through the judges again.
 workload and career benefits against available time. Two of three judges reject the first draft because its supporting arguments are
 disconnected from the claim (see the judging view above); the repaired map rates accepting at 40%.
 
-{% include figure.liquid loading="lazy" path="assets/img/projects/glassbox_step1_reply.png" title="The first reply and its argument map" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="lazy" path="assets/img/projects/glassbox_step1_reply.png" alt="First reply to the review-request question, with a QBAF map rating accepting at 40%" title="The first reply and its argument map" class="img-fluid rounded z-depth-1" %}
 
 **2. Contest.** Without rephrasing the question, the researcher raises the confidence of "you have capacity in your schedule" from 0.60 to
 0.90, watches the claim rise to 52%, and submits the edit with a short note explaining why.
 
-{% include figure.liquid loading="lazy" path="assets/img/projects/glassbox_step3_submit.png" title="Submitting an edit with a note" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="lazy" path="assets/img/projects/glassbox_step3_submit.png" alt="User raising a node confidence from 0.60 to 0.90 and submitting the edit with a note" title="Submitting an edit with a note" class="img-fluid rounded z-depth-1" %}
 
 **3. Compare.** The model adopts the edit and drops the "other commitments" attack that the note resolves; two of three judges accept the new
 map, and the claim rises to 63%. Compared with plain chat, the researcher has seen why the model leaned towards declining, watched a flawed
 map get repaired, and changed the outcome by correcting one assumption.
 
-{% include figure.liquid loading="lazy" path="assets/img/projects/glassbox_step4_after.png" title="The model's reply after the edit" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="lazy" path="assets/img/projects/glassbox_step4_after.png" alt="Model's revised reply after the edit, with the claim at 63%" title="The model's reply after the edit" class="img-fluid rounded z-depth-1" %}
 
 ## Does it cost accuracy?
 
 Argument maps are only worth having if they don't make the answers worse. With judging disabled to isolate the effect of the maps, we
 compared each framework and auto mode against chain-of-thought (CoT) for two models on three benchmarks:
+
+<div class="table-responsive" markdown="1">
 
 | Model               | Benchmark         |   CoT    |  Prop.   | Toulmin  |   QBAF   |  Bayes.  |   Auto   |
 | ------------------- | ----------------- | :------: | :------: | :------: | :------: | :------: | :------: |
@@ -111,6 +116,8 @@ compared each framework and auto mode against chain-of-thought (CoT) for two mod
 | Claude Haiku 5.5    | HellaSwag (1000)  |   85.8   |   86.2   |   86.0   |   86.2   |   85.8   | **86.5** |
 |                     | HLE-MC (563)      |   25.6   |   26.5   |   25.6   |   26.6   | **28.6** |   26.3   |
 |                     | StrategyQA (682)  | **84.6** |   84.3   |   83.7   |   82.8   |   84.3   |   83.6   |
+
+</div>
 
 Accuracy in %, best per row in bold. Maps stay close to CoT with no systematic loss, and some frameworks score slightly higher, such as
 Bayesian maps by 3.0 points on HLE with Claude. The largest drops are on StrategyQA, where Toulmin and QBAF maps trail CoT by about 5 points
@@ -139,3 +146,9 @@ Glassbox was built as a TU Delft Software Project (graded 9.0/10) by five equal 
 - built real-time token streaming from the Go backend to the multi-vendor LLM runtime, relayed live to the web and CLI clients.
 
 The work was presented at BNAIC 2026 in Maastricht, and a demo paper has been submitted to ACM IUI 2027.
+
+## Publications
+
+<div class="publications">
+{% bibliography --query @*[glassbox=true] %}
+</div>

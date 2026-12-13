@@ -2,6 +2,7 @@
 layout: page
 title: RobotControlAI
 description: Deep reinforcement learning for a simulated robot arm that reaches, pushes and lifts objects
+img: assets/img/projects/robot_control_ai.jpg
 importance: 3
 category: AI
 github: https://github.com/Frexmax/RobotControlAI
@@ -9,6 +10,12 @@ github: https://github.com/Frexmax/RobotControlAI
 
 RobotControlAI trains a simulated **Franka Panda** robot gripper to **reach**, **push** and **lift** a cube to a goal position, using
 **DDPG** (Deep Deterministic Policy Gradient). The physics simulation runs in [PyBullet](https://pybullet.org/).
+
+{% include figure.liquid loading="eager" path="assets/img/projects/robot_control_ai.jpg" alt="Simulated Franka Panda robot arm on a table in PyBullet, holding a small cube in its gripper" title="The PyBullet simulation" class="img-fluid rounded z-depth-1" %}
+
+<div class="caption">
+    The simulated Franka Panda arm in PyBullet, holding the cube in its gripper.
+</div>
 
 ## Highlights
 
