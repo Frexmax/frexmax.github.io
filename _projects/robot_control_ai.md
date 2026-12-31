@@ -11,7 +11,7 @@ github: https://github.com/Frexmax/RobotControlAI
 
 **Year:** 2026
 
-RobotControlAI trains a simulated **Franka Panda** robot gripper to **reach**, **push** and **lift** a cube to a goal position, using
+RobotControlAI trains a simulated **Franka Panda** robot arm to **reach** a target position and to **push** and **lift** a cube to a goal, using
 **DDPG** (Deep Deterministic Policy Gradient). The physics simulation runs in [PyBullet](https://pybullet.org/).
 
 {% include figure.liquid loading="eager" path="assets/img/projects/robot_control_ai.jpg" alt="Simulated Franka Panda robot arm on a table in PyBullet, holding a small cube in its gripper" title="The PyBullet simulation" class="img-fluid rounded z-depth-1" %}
@@ -22,7 +22,7 @@ RobotControlAI trains a simulated **Franka Panda** robot gripper to **reach**, *
 
 ## Highlights
 
-- **Four tasks:** reach, push, rise (lift), and a two-stage variant that first catches the cube and then lifts it to a goal, with a
+- **Four tasks:** reach, push, rise (lift), and a two-stage variant that first grasps the cube and then lifts it to a goal, with a
   separate network for each stage.
 - **DDPG training loop** with target networks, Polyak averaging and Ornstein-Uhlenbeck exploration noise.
 - **Replay buffers:** uniform, prioritized, and Hindsight Experience Replay (HER) for sparse-reward, goal-conditioned training.

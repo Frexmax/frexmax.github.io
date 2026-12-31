@@ -146,7 +146,7 @@ Glassbox was built as a TU Delft Software Project (graded 9.0/10) by five equal 
   majority of judges accept it or the model repairs it;
 - built the contest loop, in which the model receives the user's edits with recomputed values and must adopt them or justify its original
   map;
-- built real-time token streaming from the Go backend to the multi-vendor LLM runtime, relayed live to the web and CLI clients.
+- built real-time token streaming from the multi-vendor LLM runtime through the Go backend, relayed live to the web and CLI clients.
 
 The work was presented at BNAIC 2026 in Maastricht, and a demo paper has been submitted to ACM IUI 2027.
 

@@ -27,8 +27,8 @@ cv:
             until a majority of LLM judges accept it or the model repairs it."
           - "Built the contest loop: users edit map nodes, and the model receives the edits with recomputed values and must adopt them or justify its
             original map."
-          - Built real-time token streaming (SSE) from the Go backend to a multi-vendor LLM runtime (cloud and local Ollama), relayed live to web and
-            CLI clients across a 5-service architecture (React, CLI, Go, Python).
+          - Built real-time token streaming (SSE) from a multi-vendor LLM runtime (cloud and local Ollama) through the Go backend, relayed live to web
+            and CLI clients across a 5-service architecture (React, CLI, Go, Python).
           - Across 3 benchmarks and 2 models, argument maps showed no systematic accuracy loss relative to chain-of-thought.
 
       - company: AvenX
@@ -45,7 +45,7 @@ cv:
         highlights:
           - Built features for an internal AI cost-tracking dashboard used by over 50,000 employees, deployed on Citi's LightSpeed platform with
             OpenShift, Tekton and Harness for container orchestration and CI/CD.
-          - Developed from scratch a website explaining the specifications of an internal MCP server, used by engineers to build Citi-compliant MCP
+          - Developed a website from scratch explaining the specifications of an internal MCP server, used by engineers to build Citi-compliant MCP
             servers; integrated Devin Playbook for AI-assisted learning.
           - Created weekly visual reports tracking aged Docker images and software vulnerabilities, reducing aged images by 80% and vulnerabilities by
             25%.
@@ -110,8 +110,7 @@ cv:
       - name: Modeling the impact of economic factors on global CO₂ emissions
         date: 2023-11
         highlights:
-          - Used neural networks to simulate economic scenarios and measure their impact on CO₂ emissions across 3 scenarios, reaching an MSE loss of
-            0.048.
+          - Used neural networks to simulate 3 economic scenarios and measure their impact on CO₂ emissions, reaching an MSE loss of 0.048.
           - Presented at COP28 in Dubai, in the Benelux–EIB pavilion and to the Luxembourgish delegation.
 
       - name: Reinforcement learning agents in board games
@@ -138,7 +137,7 @@ cv:
 
       - title: National Jonk Fuerscher Contest 2022
         date: 2022
-        summary: Awarded a place at COP27; unable to attend due to political reasons, took part in COP28 (Dubai, December 2023) instead.
+        summary: Awarded a place at COP27; unable to attend for political reasons, took part in COP28 (Dubai, December 2023) instead.
 
     Skills:
       - name: Languages
