@@ -6,7 +6,6 @@ img: assets/img/projects/rl_gammon_board.png
 og_image: /assets/img/og/rl_gammon.jpg # link-preview card (1200x630)
 importance: 2
 category: AI
-github: https://github.com/AttackingOrDefending/RL-Gammon
 ---
 
 **Year:** 2026
@@ -21,7 +20,7 @@ The project combines several approaches to learning and playing the game:
 - **Search** over backgammon's chance nodes with star-minimax, plus rollouts and anytime search under a time budget
 - Dedicated handling of **doubling-cube decisions** and the **endgame**
 
-The game itself runs on [OpenSpiel](https://github.com/google-deepmind/open_spiel). The repository also includes tooling to enter the bot in
+The game itself runs on [OpenSpiel](https://github.com/google-deepmind/open_spiel). The project also includes tooling to enter the bot in
 the **ICGA Computer Olympiad**: it converts between the Olympiad's move format and OpenSpiel's internal actions, and can play fully
 autonomously through the Discord Computer Olympiad Interface (DCOI).
 
